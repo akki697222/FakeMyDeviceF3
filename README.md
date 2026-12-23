@@ -27,5 +27,5 @@ enable = true
 cpuName = "2x Intel(R) Celeron(R) CPU G1610 @ 2.60GHz"
 gpuVendor = "Intel"
 gpuRenderer = "Intel(R) HD Graphics"
-gpuVersion = "4.0.0"
+gpuVersion = "4.0.0 - Build 10.18.10.5161"
 ```
