@@ -17,7 +17,15 @@ gpuVersion = "4.6.0 NVIDIA 621.24"
 ```toml
 enable = true
 cpuName = "32x AMD Ryzen 9 9950X3D2 16-Core Processor"
-gpuVendor = "NVIDIA Corporation"
-gpuRenderer = "NVIDIA GeForce RTX 5090/PCIe/SSE2"
-gpuVersion = "4.6.0 NVIDIA 621.24"
+gpuVendor = "ATI Technologies Inc."
+gpuRenderer = "AMD Radeon RX 9070 XT"
+gpuVersion = "4.6.0 Core Profile Context 26.12.1.261207"
+```
+
+```toml
+enable = true
+cpuName = "2x Intel(R) Celeron(R) CPU G1610 @ 2.60GHz"
+gpuVendor = "Intel"
+gpuRenderer = "Intel(R) HD Graphics"
+gpuVersion = "4.0.0"
 ```
