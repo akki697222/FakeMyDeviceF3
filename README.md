@@ -1,3 +1,6 @@
+# FakeMyDeviceF3
+
+## Configuration example:
 ```toml
 enable = true
 cpuName = "192x AMD Ryzen Threadripper PRO 9995WX 96-Cores"
