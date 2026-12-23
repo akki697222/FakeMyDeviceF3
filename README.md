@@ -32,3 +32,5 @@ gpuVendor = "Intel"
 gpuRenderer = "Intel(R) HD Graphics"
 gpuVersion = "4.0.0 - Build 10.18.10.5161"
 ```
+
+<img width="1919" height="1041" alt="image" src="https://github.com/user-attachments/assets/9c1a287d-27d1-4bf6-b606-988767dbcfa6" />
